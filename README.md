@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/save-message-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Context Menu` `Bookmark` `DM` `Embed` `Bot` `Code`
 
 ## 🚀 Setup
