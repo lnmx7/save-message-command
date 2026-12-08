@@ -2,7 +2,7 @@
 
 > A message context menu command: right-click any message → Apps → "Save message", and the bot sends you a copy in your DMs with its link and the first image in it. Like a bookmark feature.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/save-message-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/save-message-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Context Menu` `Bookmark` `DM` `Embed` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`bookmark.js`](bookmark.js).
 أمر من قائمة الرسالة: كليك يمين على أي رسالة ← التطبيقات ← «حفظ الرسالة»، فيرسل البوت لك نسخة منها في الخاص مع رابطها وأول صورة فيها. مثل ميزة الإشارة المرجعية.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/save-message-command/releases)
